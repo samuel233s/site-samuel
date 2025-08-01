@@ -1,0 +1,314 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #0f2027;  /* fallback */
+  background: linear-gradient(145deg, #00b3ff, #000000, #000000);
+  font-family: 'Segoe UI', sans-serif;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* TEXTO CENTRALIZADO */
+.container {
+  z-index: 1;
+}
+
+h1 {
+  font-size: 3em;
+  text-shadow: 0 0 15px #00f7ff, 0 0 30px #03e5ec;
+  animation: brilho 2s infinite alternate;
+}
+
+/* EFEITO BRILHO */
+@keyframes brilho {
+  from { text-shadow: 0 0 5px #00f7ff; }
+  to   { text-shadow: 0 0 30px #00f7ff; }
+}
+
+/* PARTÍCULAS SIMPLES COM CSS */
+.particle {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  animation: flutuar linear infinite;
+}
+
+@keyframes flutuar {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh) scale(0.3);
+    opacity: 0;
+  }
+}
+
+
+/* From Uiverse.io by Na3ar-17 */ 
+.button {
+  border: none;
+  outline: none;
+  background-color: #3a3a3a;
+  width: 180px;
+  height: 60px;
+  font-size: 18px;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s;
+}
+
+.button::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  width: 106%;
+  height: 120%;
+  z-index: -1;
+  border-radius: inherit;
+  transition: all 0.3s;
+}
+
+.gradient-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 106%;
+  height: 115%;
+  overflow: hidden;
+  border-radius: inherit;
+  z-index: -2;
+  filter: blur(10px);
+  transition: all 0.3s;
+}
+
+.gradient {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 110%;
+  aspect-ratio: 1;
+  border-radius: 100%;
+  transition: all 0.3s;
+  background-image: linear-gradient(
+    90deg,
+    hsl(175, 100%, 50%),
+    hsl(271, 81%, 64%),
+    hsl(316, 81%, 64%),
+    hsl(1, 81%, 64%),
+    hsl(46, 81%, 64%),
+    hsl(91, 81%, 64%),
+    hsl(136, 81%, 64%),
+    hsl(181, 81%, 64%)
+  );
+  animation: rotate 2s linear infinite;
+  filter: blur(10px);
+}
+
+.label {
+  width: 156px;
+  height: 45px;
+  text-align: center;
+  line-height: 45px;
+  border-radius: 22px;
+  background-color: rgba(43, 43, 43, 1);
+  background-image: linear-gradient(
+    180deg,
+    rgb(43, 43, 43) 0%,
+    rgb(68, 68, 68) 100%
+  );
+}
+
+.button:hover .gradient-container {
+  transform: translate(-50%, -50%) scale(0.98);
+  filter: blur(5px);
+}
+
+.button:hover .gradient {
+  filter: blur(5px);
+}
+
+@keyframes rotate {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+
+button:hover {
+  background: #00f7ff;
+  color: black;
+  box-shadow: 0 0 20px #00f7ff;
+}
+button {
+  margin-top: 20px;
+  padding: 15px 30px;
+  font-size: 1.2em;
+  font-weight: bold;
+  border: 2px solid #00f7ff;
+  border-radius: 30px;
+  background: transparent;
+  color: #00f7ff;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #00f7ff;
+  color: black;
+  box-shadow: 0 0 20px #00f7ff;
+}
+
+#particles-js {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+/* Centralizar conteúdo */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  background-color: #000; /* fundo escuro para destacar o neon */
+  text-align: center;
+}
+
+/* Estilizar menu */
+.nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 30px 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.nav a {
+  color: #00f7ff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #ff00ff;
+  text-shadow: 0 0 10px #ff00ff;
+}
+
+/* Seções */
+section {
+  padding: 80px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+section h2 {
+  font-size: 2em;
+  margin-bottom: 10px;
+  color: #00f7ff;
+  text-shadow: 0 0 10px #00f7ff;
+}
+
+section p {
+  font-size: 1.1em;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* Botão do Discord */
+.button {
+  display: inline-block;
+  position: relative;
+  background-color: transparent;
+  border: 2px solid #00f7ff;
+  padding: 12px 30px;
+  color: #00f7ff;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 40px;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.button:hover {
+  background-color: #00f7ff;
+  color: black;
+  box-shadow: 0 0 15px #00f7ff;
+}
+
+/* Gradient decorativo */
+.gradient-container {
+  display: none; /* pode usar depois se quiser efeito de camada */
+}
+.info-box {
+  position: fixed;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 247, 255, 0.1);
+  border: 1px solid #00f7ff;
+  border-radius: 12px;
+  padding: 10px 20px;
+  color: #00f7ff;
+  font-weight: bold;
+  font-size: 14px;
+  text-shadow: 0 0 5px #00f7ff;
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+  transition: opacity 0.3s;
+}
+
+.info-box:hover {
+  opacity: 0.6;
+}
+
+.texto-inferior {
+  position: fixed;
+  bottom: 850px; /* distancia do fundo da tela */
+  left: 7%;    /* centraliza horizontalmente */
+  transform: translateX(-50%); /* completa a centralização */
+  
+  padding: 10px 20px;
+  color: #04a9eb;
+  background: rgb(2, 136, 177);
+  border-radius: 10px;
+  font-weight: bold;
+  text-shadow: 0 0 5px #0066ff;
+  backdrop-filter: blur(5px);
+  z-index: 1000;
+}
+
+.direita
+{
+  text-shadow: #00f7ff;
+   position: fixed;
+  bottom: 800px; /* distancia do fundo da tela */
+  left: 53%;    /* centraliza horizontalmente */
+  transform: translateX(-50%); /* completa a centralização */
+}
